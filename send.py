@@ -10,7 +10,7 @@ EMAIL_PASSWORD = 'suasenha↑'
 #criar e-mail
 msg = EmailMessage()
 msg['Subject'] = 'Titulo da Msg'
-msg['From'] = 'email@origem↑'
+msg['From'] = EMAIL_ADDRESS
 msg['To']= 'email@destino'
 msg.set_content('Mensagem que será enviada.')
 
